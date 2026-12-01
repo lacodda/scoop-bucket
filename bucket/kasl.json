@@ -1,13 +1,13 @@
 {
-    "version": "1.25.0",
+    "version": "1.26.0",
     "description": "Work activity tracker: workday and break detection, tasks and reports",
     "homepage": "https://kasl.lacodda.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lacodda/kasl/releases/download/v1.25.0/kasl-v1.25.0-x86_64-pc-windows-msvc.zip",
-            "hash": "ce47e183709a6ac8ee82052f5533110640f894c1fb34484bf153f2b8d993d0d1",
-            "extract_dir": "kasl-v1.25.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/lacodda/kasl/releases/download/v1.26.0/kasl-v1.26.0-x86_64-pc-windows-msvc.zip",
+            "hash": "766b0d24bf659f044e8ca46390b662290dd8f3bfb98b49d5c42386fae673c6d8",
+            "extract_dir": "kasl-v1.26.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
