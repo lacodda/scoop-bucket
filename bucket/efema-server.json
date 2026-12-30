@@ -1,13 +1,13 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "description": "Sync relay for local-first apps: it keeps changes in order and cannot read them",
     "homepage": "https://lacodda.github.io/efema/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lacodda/efema/releases/download/v0.14.0/efema-server-v0.14.0-x86_64-pc-windows-msvc.zip",
-            "hash": "5b05e546bf51bcad93f8e93f62aefc60ef7c50f527ee84225140c0ebbeb00133",
-            "extract_dir": "efema-server-v0.14.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/lacodda/efema/releases/download/v0.15.0/efema-server-v0.15.0-x86_64-pc-windows-msvc.zip",
+            "hash": "61b3f9b1b9f50a3305148891d152a1a6faab6162983b7a06a8bf3d104bf68ed4",
+            "extract_dir": "efema-server-v0.15.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
