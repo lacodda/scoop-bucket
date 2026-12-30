@@ -1,13 +1,13 @@
 {
-    "version": "2.28.0",
+    "version": "2.28.1",
     "description": "Start a new web application on the lacodda line's stack with one command",
     "homepage": "https://lyrn.lacodda.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lacodda/lyrn/releases/download/v2.28.0/lyrn-v2.28.0-x86_64-pc-windows-msvc.zip",
-            "hash": "10ac8314427e22af5278d3cf1125fdab2efe23a150478711be3533962945254e",
-            "extract_dir": "lyrn-v2.28.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/lacodda/lyrn/releases/download/v2.28.1/lyrn-v2.28.1-x86_64-pc-windows-msvc.zip",
+            "hash": "90ce087479dc9790cfd18ca8864668c7c8f9fc25bbfafb2d838843a2fa4db0b4",
+            "extract_dir": "lyrn-v2.28.1-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
