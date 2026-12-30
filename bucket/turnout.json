@@ -1,13 +1,13 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Point local apps at any backend stand, keep servers and secrets, and deploy",
     "homepage": "https://lacodda.github.io/turnout/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lacodda/turnout/releases/download/v1.8.0/turnout-v1.8.0-x86_64-pc-windows-msvc.zip",
-            "hash": "6b1ebfdcee61ebb7c5d8caaec5ce9d592b4cad474e0fad9c8f26e8faeab74780",
-            "extract_dir": "turnout-v1.8.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/lacodda/turnout/releases/download/v1.9.0/turnout-v1.9.0-x86_64-pc-windows-msvc.zip",
+            "hash": "a9e8991ff31a7276036ec9298de6b6645827d44db63583a792f6ae01e0d17f56",
+            "extract_dir": "turnout-v1.9.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
